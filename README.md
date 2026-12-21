@@ -4,6 +4,6 @@ The content is NOT made by me, I have just used to for the purpose of making fla
 Deck Descriptions:
 
 Multivariable Calculus - Year 2 Term 1 module. 107 cards covering Subscript Notation; Path, Surface, Volume Integrals; Green's, Divergence, Stokes' Theorems; Curvilinear Coordinates; Calculus of Variations
-Analysis 2: Real Analysis - Year 2 Term 1 module, --- cards covering Continuity, Differentiability on R^n, Metric spaces, Topological spaces, Completeness, Compactness, Connectedness
+Analysis 2: Real Analysis - Year 2 Term 1 module, 170 cards covering Continuity on R^n, Differentiability on R^n, Metric spaces, Topological spaces, Completeness, Compactness, Connectedness
 
-TO-DO: Analysis 2 - Real Analysis, Linear Algebra Year 2, Probability for Statistics
+TO-DO: Linear Algebra Year 2, Probability for Statistics
