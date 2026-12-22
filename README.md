@@ -7,4 +7,6 @@ Multivariable Calculus - Year 2 Term 1 module. 107 cards covering Subscript Nota
 
 Analysis 2: Real Analysis - Year 2 Term 1 module, 170 cards covering Continuity on R^n, Differentiability on R^n, Metric spaces, Topological spaces, Completeness, Compactness, Connectedness
 
-TO-DO: Linear Algebra Year 2, Probability for Statistics
+Linear Algebra Year 2 - Year 2 Term 1 module, --- cards covering Direct Sums, Quotient Spaces, Triangularisation, Cayley-Hamilton Theorem, Polynomials, Primary Decomposition, Jordan & Rational Canonical Forms, Dual Spaces, Inner Product Spaces, Spectral Theorem, Bilinear & Quadratic Forms
+
+TO-DO: Probability for Statistics
