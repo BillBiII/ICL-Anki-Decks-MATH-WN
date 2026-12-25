@@ -11,5 +11,5 @@ Linear Algebra Year 2 - Year 2 Term 1 module, 138 cards covering Direct Sums, Qu
 
 Probability for Statistics - Year 2 Term 1 module, 145 cards covering Probability Theory, Random Variables, Multivariate Random Variables, Convergence of Random Variables, Central Limit Theorem and Stochastic Processes
 
-AI used in process: To find how to display certain things items in MathJax, such as \leftrightarrow (used for communication between 2 states in a Stochastic process) or \supset (used for a decreasing sequence of sets).
+AI used in process: GPT-6 to find how to display hard to find items in MathJax, such as \leftrightarrow (used for communication between 2 states in a Stochastic process) or \supset (used for a decreasing sequence of sets).
 
