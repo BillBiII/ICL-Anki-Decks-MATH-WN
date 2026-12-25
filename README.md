@@ -10,3 +10,6 @@ Analysis 2: Real Analysis - Year 2 Term 1 module, 170 cards covering Continuity 
 Linear Algebra Year 2 - Year 2 Term 1 module, 138 cards covering Direct Sums, Quotient Spaces, Triangularisation, Cayley-Hamilton Theorem, Polynomials, Primary Decomposition, Jordan & Rational Canonical Forms, Dual Spaces, Inner Product Spaces, Spectral Theorem, Bilinear & Quadratic Forms
 
 Probability for Statistics - Year 2 Term 1 module, 145 cards covering Probability Theory, Random Variables, Multivariate Random Variables, Convergence of Random Variables, Central Limit Theorem and Stochastic Processes
+
+AI used in process: To find how to display certain things items in MathJax, such as \leftrightarrow (used for communication between 2 states in a Stochastic process) or \supset (used for a decreasing sequence of sets).
+
